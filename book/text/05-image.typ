@@ -10,7 +10,7 @@ The _Discourse on Method_ begins with a joke that its author meant seriously:
 
 #bq([@descartes1850[Part I]])[Good sense is, of all things among men, the most equally distributed; for every one thinks himself so abundantly provided with it, that those even who are the most difficult to satisfy in everything else, do not usually desire a larger measure of this quality than they already possess.]
 
-Deleuze takes the sentence as the clearest statement of what he calls the image of thought. Philosophers have claimed to begin without presuppositions, and Descartes begins by doubting everything he was taught. Deleuze argues that a presupposition survives the doubt in the form 'everybody knows': everybody knows what it means to think, and that thought by nature seeks the true. The thinker has a good will and thought has an upright nature. Deleuze counts eight postulates in this image, and the one that matters most for the plates is the model of recognition, in which thinking is the agreement of all the faculties on an object that they take to be one and the same.
+Deleuze takes the sentence as a statement of what he calls the image of thought. Descartes and Hegel, as Deleuze reads them at the start of the chapter, each claimed to begin without presuppositions, and Descartes begins by doubting everything he was taught. Deleuze argues that a presupposition survives the doubt in the form 'everybody knows': everybody knows what it means to think, and that thought by nature seeks the true. The thinker has a good will and thought has an upright nature. Deleuze counts eight postulates in this image, and the plates take up the third, the model of recognition, in which thinking is the agreement of all the faculties on an object that they take to be one and the same.
 
 == Recognition
 
@@ -29,7 +29,7 @@ What is encountered forces sensibility to its own limit, and Deleuze describes a
 @pl-fuse[Plate] draws the chain as a fuse. Each faculty sits at a knot on the cord with its proper object written beneath, the _sentiendum_ of sensibility, the _phantasteon_ of imagination, the _memorandum_ of memory and the _cogitandum_ of thought, and the spark runs along the cord from one to the next.
 
 #plate("/build/fig/powder-fuse.pdf", [The discordant use of the faculties],
-  [The faculties are knots on a single cord, so the plate puts them into a common space through which the violence travels, and a common space for the faculties is what common sense provides and what the discordant use refuses. The order on the cord is fixed. Deleuze gives the order from sensibility to thought for the Platonic case and leaves other orders open, and the plate cannot.],
+  [The faculties are knots on a single cord, so the plate puts them into a common space through which the violence travels, and a common space for the faculties is what Deleuze says common sense provides and what he denies them in their discordant use. The order on the cord is fixed. Deleuze gives the order from sensibility to thought for the Platonic case and leaves other orders open, and the plate cannot.],
   id: "powder-fuse", lbl: <pl-fuse>)
 
 == Learning to swim

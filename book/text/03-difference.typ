@@ -6,7 +6,7 @@
     [A drawing on white paper has to give the sky a colour and an edge, so the cloud of pencil becomes a second figure with an outline of its own, and the lightning is distinguished from something that is itself distinguished. In the sentence the drawing follows, the sky stays undistinguished. The small figure on the ground adds a witness, which the sentence also does without.],
     credit: [drawing by Attention and Difference], lbl: <pl-lightning>, float: false))
 
-The chapter opens with an image that Deleuze uses for a page and then leaves:
+On the first page of the chapter Deleuze gives an image that returns in the second chapter as the dark precursor and in the fifth as the flash of a difference of potential:
 
 #bq([@deleuze1994[p. 28]])[Instead of something distinguished from something else, imagine something which distinguishes itself – and yet that from which it distinguishes itself does not distinguish itself from it. Lightning, for example, distinguishes itself from the black sky but must also trail it behind, as though it were distinguishing itself from that which does not distinguish itself from it.]
 
@@ -14,7 +14,7 @@ Difference in the ordinary sense is a relation between two things that are alrea
 
 == The four shackles
 
-Philosophy, Deleuze argues, has made difference thinkable only by tying it to something else. 'Difference becomes an object of representation always in relation to a conceived identity, a judged analogy, an imagined opposition or a perceived similitude' @deleuze1994[p. 29]. Much later in the book he calls these 'the four iron collars of representation' @deleuze1994[p. 262], and the drawing in @pl-shackles shows them as four red clamps along a blue line.
+Deleuze argues that philosophers from Aristotle on have made difference thinkable only by tying it to something else. In the third chapter he writes that 'difference becomes an object of representation always in relation to a conceived identity, a judged analogy, an imagined opposition or a perceived similitude' @deleuze1994[p. 138]. Later in the book he calls these 'the four iron collars of representation' @deleuze1994[p. 262], and the drawing in @pl-shackles shows them as four red clamps along a blue line.
 
 #plate("/drawings/dr-1-four-shackles.webp", [The four shackles of representation],
   [Each clamp flattens a short stretch of the line and the line keeps its waves in between, which is close to Deleuze's complaint that representation catches difference only at certain points. The clamps stand in a row, though, so the line seems to meet them one after another. In Aristotle the four work together on the same difference at once, as parts of one system, and that is why Deleuze attacks them together.],
@@ -22,7 +22,7 @@ Philosophy, Deleuze argues, has made difference thinkable only by tying it to so
 
 Deleuze builds the four out of Aristotle. Identity in the concept is the form of specific difference, the difference that divides a genus into its species, as _rational_ divides _animal_ into human and the rest. Opposition is Aristotle's claim, in the _Metaphysics_, that the greatest difference is contrariety, so that difference is at its largest when two species face each other inside one genus. Analogy covers the highest genera. Being is not itself a genus, in Aristotle's account, and so the categories (substance, quantity, quality and the rest) relate to being by analogy, as several senses of one word. Resemblance covers the other end, the individuals in the lowest species, which differ only in degree and are told apart by perceiving how far they resemble one another.
 
-The result is that difference is always measured from inside an identity. Specific difference is a moderate difference, Deleuze says, the right size for a concept to hold. Differences between genera are too large and fall to analogy, and differences between individuals are too small and fall to resemblance. @pl-tree[Plate] draws the arrangement as the tree that Porphyry built from Aristotle's categories, with substance at the top and the human being at the foot, and each branch the tree leaves behind closed in a red pen.
+The result is that difference is always measured from inside an identity. Specific difference is a moderate difference, Deleuze says, the right size for a concept to hold. Differences between genera are too large and fall to analogy, and differences between individuals are too small and fall to resemblance. @pl-tree[Plate] draws the arrangement as the tree that medieval logicians drew from Porphyry's _Isagoge_, with substance at the top and the human being at the foot, and each branch the tree leaves behind closed in a red pen.
 
 #plate("/build/fig/tree-and-field.pdf", [Two distributions],
   [The right half of the plate scatters the words of the tree across an open field, so the nomadic distribution appears as a hierarchy taken apart, made of its leftovers. In the film the words leave the tree and drift into the field, which makes the nomadic distribution come second, as an undoing. Deleuze treats it as the more basic of the two and the tree as a division imposed on it. A better right half would have no words of the tree's in it at all.],
@@ -32,7 +32,7 @@ The right half of @pl-tree is the other kind of distribution. Deleuze follows th
 
 == One voice
 
-The date at the head of this chapter is for John Duns Scotus. In his lectures on Peter Lombard, given at Oxford around 1300 and then in Paris, Scotus argued against Thomas Aquinas that being is univocal: said in one and the same sense of God and of creatures, so that a creature can form a concept of God from the concept of being it already has. Deleuze takes this argument out of its theology and puts it at the centre of his book. 'There has only ever been one ontological proposition: Being is univocal', he writes, and 'a single voice raises the clamour of being' @deleuze1994[p. 35].
+The date at the head of this chapter is for John Duns Scotus. In his lectures on Peter Lombard, given at Oxford around 1300 and then in Paris, Scotus argued against Henry of Ghent that being is univocal, said in one and the same sense of God and of creatures, so that a creature can form a concept of God from the concept of being it already has. Deleuze takes this argument out of its theology and puts it at the centre of his book. 'There has only ever been one ontological proposition: Being is univocal', he writes, and 'a single voice raises the clamour of being' @deleuze1994[p. 35].
 
 Univocity is a claim about how being is said. Being is said in one sense of everything of which it is said, and what it is said of are differences. Aristotle's analogy gave each category its own sense of being and fixed every being to a category. Univocity gives up the categories and leaves one sense of being for all the individual differences, which are distributed nomadically across it, each going as far as it can go. Deleuze finds three moments in the history of the idea. In Scotus univocal being is neutral, a concept indifferent to finite and infinite. In Spinoza it becomes substance, expressed in attributes and modes, though the modes still depend on substance and not the other way round. In Nietzsche, Deleuze argues, it becomes the eternal return, where being is said of becoming and identity turns around difference.
 
@@ -54,7 +54,7 @@ Read as cosmology, the passage says that the same things come back in the same o
   [The right half turns Nietzsche's test into an operation on a distribution of numbers, so that 'extreme' means far from the mean along one axis. For Deleuze a form is extreme when it goes to the limit of its power, and the test that sorts it is the demon's question, which nobody could put to a number. The left half is a fair small version of model collapse. Sampling noise alone makes the variance of the fitted curve drift towards zero, and the real experiments add errors of approximation and of the learning method.],
   id: "eternal-return", lbl: <pl-return>)
 
-Both halves of the plate feed a process its own output, and they differ in what each keeps. The afterword comes back to the left one.
+Both halves of the plate feed a process its own output, and they differ in what each keeps.
 
 == The simulacrum
 

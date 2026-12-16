@@ -8,7 +8,7 @@
 
 Hume's account of causation starts from the fact that a single pair of events shows nothing beyond itself. A billiard ball strikes another and the second moves, and nothing in the one impact tells us that the second ball had to move. Only after the pair has been seen many times do we expect the second motion when we see the first. Hume insists on this at the point where his reader is most likely to resist it:
 
-#bq([@hume1739[I.iii.14]])[Before we are reconciled to this doctrine, how often must we repeat to ourselves, that the simple view of any two objects or actions, however related, can never give us any idea, of power, or of a connexion betwixt them: that this idea arises from the repetition of their union: that the repetition neither discovers nor causes any thing in the objects, but has an influence only on the mind, by that customary transition it produces: that this customary transition is, therefore, the same with the power and necessity; which are consequently qualities of perceptions, not of objects, and are internally felt by the soul, and not perceivd externally in bodies?]
+#bq([@hume1739[I.iii.14]])[Before we are reconciled to this doctrine, how often must we repeat to ourselves, that the simple view of any two objects or actions, however related, can never give us any idea, of power, or of a connexion betwixt them: that this idea arises from the repetition of their union: that the repetition neither discovers nor causes any thing in the objects, but has an influence only on the mind, by that customary transition it produces: that this customary transition is, therefore, the same with the power and necessity; which are consequently qualities of perceptions, not of objects, and are internally felt by the soul, and not perceiv'd externally in bodies?]
 
 Deleuze reduces this to a thesis: 'Repetition changes nothing in the object repeated, but does change something in the mind which contemplates it' @deleuze1994[p. 70]. His example is a clock. Each tick is independent of the next, and in the series AB, AB, AB each case is complete when the next begins, so that the series has no existence in the objects. When A appears again, though, the mind expects B. Something has contracted the cases into a present in which the earlier ones are retained and the next one is awaited.
 
@@ -16,7 +16,7 @@ Deleuze calls this contraction a passive synthesis. The mind does not carry it o
 
 == Larval subjects
 
-Deleuze does not keep the passive synthesis inside human minds. A habit, for him, is a contraction, and contractions take place at every level of an organism. 'We are made of contracted water, earth, light and air', he writes, before any recognition or any sense of these things @deleuze1994[p. 73]. He speaks of the contemplations of the heart and the cells, and he calls the selves that these contractions form larval subjects, thousands of small selves of which an organism is composed. The move is easy to read past. Hume's associationism has become a biology in which wheat contracts the earth and the damp it grows from, and Deleuze means it as literally as he means anything, since for him a contraction is a contemplation wherever it happens.
+Hume kept the synthesis in the mind, and Deleuze extends it to every level of an organism. A habit, for him, is a contraction, and contractions take place at every level of an organism. 'We are made of contracted water, earth, light and air', he writes, before any recognition or any sense of these things @deleuze1994[p. 73]. He speaks of the contemplations of the heart and the cells, and he calls the selves that these contractions form larval subjects, thousands of small selves of which an organism is composed. The move is easy to read past. Hume's associationism has become a biology in which wheat contracts the earth and the damp it grows from, and Deleuze means it as literally as he means anything, since for him a contraction is a contemplation wherever it happens.
 
 == The pure past
 
@@ -36,11 +36,11 @@ The drawing by Attention and Difference in @pl-cone-theirs follows a recollectio
 
 == Time out of joint
 
-The third synthesis begins from a line of _Hamlet_. The ghost has told Hamlet what was done and what he has to do, and Hamlet answers:
+The third synthesis begins from a line of _Hamlet_. The Ghost has told Hamlet what was done and what he has to do, and when it has gone Hamlet says to Horatio and Marcellus:
 
-#bq([@shakespeare1623[1.5]])[The time is out of joint:--O cursed spite, \ That ever I was born to set it right!--]
+#bq([@shakespeare1998[1.5]])[The time is out of joint:--O cursed spite, \ That ever I was born to set it right!--]
 
-Deleuze reads 'out of joint' through Kant. A hinge, a _cardo_, keeps a door turning about a fixed axis, and time in antiquity was hinged to the cardinal points through which the heavens move, so that time measured movement. When time is out of joint it no longer measures anything. It becomes, in the phrase Deleuze takes from Kant, the pure and empty form of time, a straight line on which before and after are distributed unequally. What divides them is a caesura, an act too large for the one who has to do it, like Hamlet's revenge or Oedipus's discovery. Hamlet is before the act for most of the play. During the voyage to England he becomes equal to it, and after it the agent himself is shattered.
+Deleuze reads 'out of joint' through Kant. A hinge, a _cardo_, keeps a door turning about a fixed axis, and time in antiquity was hinged to the cardinal points through which the heavens move, so that time measured movement. When time is out of joint it no longer measures anything. It becomes what Deleuze, reading Kant, calls the pure and empty form of time, a straight line on which before and after are distributed unequally. What divides them is a caesura, an act too large for the one who has to do it, like Hamlet's revenge or Oedipus's discovery. Hamlet is before the act for most of the play. During the voyage to England he becomes equal to it, and after it the agent himself is shattered.
 
 The 'I' that lives in this time is fractured. Kant had separated the I that thinks from the self that receives its own thought in time, and Deleuze reads the separation as a crack that runs through the subject. @pl-hinge[Plate] draws the change in three stages: a circle with its cardinal points, the circle unrolled, and a straight line with a caesura and a cracked I.
 
